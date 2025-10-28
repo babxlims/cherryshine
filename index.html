@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cherry Shine Beauty</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  
+
+  <link rel="stylesheet" href="style.css">
+  
+</head>
+<body>
+
+  <header
+  style="display: flex; align-items: center; gap: 15px;">
+  <img src="Sweet.jpg" alt="logo" style="width: 70px; height: 70px; border-radius: 50%;">
+  <h1>Cherry Shine Beauty 🍒</h1>
+    <nav>
+      <a href="#about">Sobre</a>
+      <a href="#products">Produtos</a>
+      <a href="#contact">Contato</a>
+    </nav>
+    <div id="cart">
+      🛒 <span id="cart-count">0</span> itens | <span id="cart-total">R$0</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Beleza minimalista, brilho real</h2>
+    <p>Explore nossa linha de maquiagem e descubra produtos que combinam estética, qualidade e simplicidade.</p>
+    <button onclick="scrollToProducts()">Ver Produtos</button>
+  </section>
+
+  <section id="about" class="fade-in">
+    <h3>Sobre Cherry Shine</h3>
+    <p>Cherry Shine Beauty oferece produtos de maquiagem com design minimalista e cores sofisticadas, pensados para quem valoriza a estética e praticidade.</p>
+  </section>
+<section id="products" class="fade-in">
+  <h3>Produtos</h3>
+  <div class="products">
+    <div class="product-card" data-price="45">
+      <img src="batomvermelho.jpg" alt="Batom Vermelho">
+      <h4>Batom Vermelho</h4>
+      <p class="price">R$ 45,00</p>
+      <p>Acabamento matte, longa duração.</p>
+      <button onclick="buyProduct('Batom Vermelho', 45)">Comprar</button>
+    </div>
+    <div class="product-card" data-price="35">
+      <img src="blush.jpg" alt="Blush Rosado">
+      <h4>Blush Rosado</h4>
+      <p class="price">R$ 35,00</p>
+      <p>Toque suave e natural nas bochechas.</p>
+      <button onclick="buyProduct('Blush Rosado', 35)">Comprar</button>
+    </div>
+    <div class="product-card" data-price="40">
+      <img src="sombra.webp" alt="Sombra Neutra">
+      <h4>Sombra Neutra</h4>
+      <p class="price">R$ 40,00</p>
+      <p>Cores versáteis para todos os looks.</p>
+      <button onclick="buyProduct('Sombra Neutra', 40)">Comprar</button>
+    </div>
+    <div class="product-card" data-price="50">
+      <img src="ilu.jpg" alt="Iluminador">
+      <h4>Iluminador</h4>
+      <p class="price">R$ 50,00</p>
+      <p>Brilho sutil para realçar a beleza natural.</p>
+      <button onclick="buyProduct('Iluminador', 50)">Comprar</button>
+    </div>
+  </div>
+</section>
+
+
+  <section id="contact" class="fade-in">
+    <h3>Contato</h3>
+    <p>Entre em contato para saber mais sobre nossos produtos:</p>
+    <form id="contactForm">
+      <input type="text" placeholder="Nome" required>
+      <input type="email" placeholder="Email" required>
+      <textarea placeholder="Mensagem" rows="4" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 CherryShine Beauty. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
